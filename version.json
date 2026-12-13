@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.31-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.31/EMVision-update-2.2.31-win-x64.zip",
+  "assetName": "EMVision-update-2.2.32-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.32/EMVision-update-2.2.32-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "d11323abc90b3af64c561a2c8aa3bc505d805414e8bf5b41ae9d4b31ae8bcbab",
-  "exeSizeBytes": 12177920,
+  "exeSha256": "056ab332108d7070c8248cda0aab69c1fef32692b0d6a00ad28c8a318d7723ad",
+  "exeSizeBytes": 12444672,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-13T17:40:04+09:00",
+  "publishedAt": "2026-12-13T21:10:44+09:00",
   "releaseNotes": {
-    "en": "Camera-trigger measurement with per-part results, Basler hardware trigger (Bayer transfer and gray output for color cameras), in-browser training, faster Blob and edge pattern search, permanent-only license mode",
-    "ko": "카메라 트리거 계측과 자재 단위 처리, Basler 하드웨어 트리거(컬러 카메라 Bayer 전송·흑백 변환), 브라우저 학습, Blob·에지 패턴 서치 속도 개선, 영구 인증 전용 모드"
+    "en": "Measure shaft and wafer centers, radii, flat angles and notch directions with CircleAlign.",
+    "ko": "원형 정렬 유닛으로 샤프트와 웨이퍼의 중심, 반지름, D컷과 노치의 방향을 측정합니다."
   },
-  "releaseTag": "v2.2.31",
+  "releaseTag": "v2.2.32",
   "schemaVersion": 1,
-  "sha256": "67a9a21357309f9e1be3fc75f16e49ae6d839548905c006438e174ed27b71b48",
-  "signature": "949422d0ab5c3f2f7adcbf7aa734461f3fb9eddd7eb6860c5c8a114759aeb12fb28d320ebd3eb77193da7c15fee84e29d56cea780a716ad39dcc27b4a41c5867",
+  "sha256": "f062375b2bc5f472e4788ff95ed5ad320b2b45078ce07fb16e4666a4abbffa9d",
+  "signature": "cd3ecbb958adf1a980d3df8bf522ef91fd5d8234a98ab93de1e981137f1c5008339cfbb1924c927e4bf2df47628212b013fc1e95f17b987779767145c018369e",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5112750,
-  "version": "2.2.31"
+  "sizeBytes": 5201587,
+  "version": "2.2.32"
 }
