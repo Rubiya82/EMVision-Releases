@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.30-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.30/EMVision-update-2.2.30-win-x64.zip",
+  "assetName": "EMVision-update-2.2.31-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.31/EMVision-update-2.2.31-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "d8ef1c5bb2f8e61d6643059c2a41153c58dc41b74567875ca7dc555d0a6a1498",
-  "exeSizeBytes": 11311104,
+  "exeSha256": "d11323abc90b3af64c561a2c8aa3bc505d805414e8bf5b41ae9d4b31ae8bcbab",
+  "exeSizeBytes": 12177920,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-11-20T00:21:18+09:00",
+  "publishedAt": "2026-12-13T17:40:04+09:00",
   "releaseNotes": {
-    "en": "Image master calibration now stops at a step whose mark deviates from the predicted position (wrong axis, reverse or no motion, or a large measurement jump) and reports the likely cause; overlay text is green on a transparent background",
-    "ko": "화상 마스터 캘리브레이션 진행 중 위치 이탈 감시 — 로봇이 다른 축·반대로 움직였거나 측정이 심하게 튀면 그 스텝에서 중단하고 원인을 알림, 화면 글자 녹색·투명 배경"
+    "en": "Camera-trigger measurement with per-part results, Basler hardware trigger (Bayer transfer and gray output for color cameras), in-browser training, faster Blob and edge pattern search, permanent-only license mode",
+    "ko": "카메라 트리거 계측과 자재 단위 처리, Basler 하드웨어 트리거(컬러 카메라 Bayer 전송·흑백 변환), 브라우저 학습, Blob·에지 패턴 서치 속도 개선, 영구 인증 전용 모드"
   },
-  "releaseTag": "v2.2.30",
+  "releaseTag": "v2.2.31",
   "schemaVersion": 1,
-  "sha256": "663d1c606f41ec22e114a2c3d039e7692532d2c46f9ae73f3d2f2c6d59d3d084",
-  "signature": "c40b33f3a39fb7638a492ce7a4ccc20837acc0d83f4fdba207fa2e9ec33601d1fa739739e4d5aa94cd87cb810fedbaaff0b37a4d0ef0f92857d86c02ed912da5",
+  "sha256": "67a9a21357309f9e1be3fc75f16e49ae6d839548905c006438e174ed27b71b48",
+  "signature": "949422d0ab5c3f2f7adcbf7aa734461f3fb9eddd7eb6860c5c8a114759aeb12fb28d320ebd3eb77193da7c15fee84e29d56cea780a716ad39dcc27b4a41c5867",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 4782969,
-  "version": "2.2.30"
+  "sizeBytes": 5112750,
+  "version": "2.2.31"
 }
