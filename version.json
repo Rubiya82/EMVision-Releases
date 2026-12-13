@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.32-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.32/EMVision-update-2.2.32-win-x64.zip",
+  "assetName": "EMVision-update-2.2.33-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.33/EMVision-update-2.2.33-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "056ab332108d7070c8248cda0aab69c1fef32692b0d6a00ad28c8a318d7723ad",
-  "exeSizeBytes": 12444672,
+  "exeSha256": "ee31ba84ba102d9f550b917c579633f848f8bd2ca45898e3a9b7572330f20c01",
+  "exeSizeBytes": 12455424,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-13T21:10:44+09:00",
+  "publishedAt": "2026-12-14T07:22:37+09:00",
   "releaseNotes": {
-    "en": "Measure shaft and wafer centers, radii, flat angles and notch directions with CircleAlign.",
-    "ko": "원형 정렬 유닛으로 샤프트와 웨이퍼의 중심, 반지름, D컷과 노치의 방향을 측정합니다."
+    "en": "Updated Windows dashboard, web results, NG details and BUSY indicators.",
+    "ko": "Windows 메인 화면 배치와 웹 결과 표를 개선하고 NG 사유와 설정 중 BUSY 상태를 표시합니다."
   },
-  "releaseTag": "v2.2.32",
+  "releaseTag": "v2.2.33",
   "schemaVersion": 1,
-  "sha256": "f062375b2bc5f472e4788ff95ed5ad320b2b45078ce07fb16e4666a4abbffa9d",
-  "signature": "cd3ecbb958adf1a980d3df8bf522ef91fd5d8234a98ab93de1e981137f1c5008339cfbb1924c927e4bf2df47628212b013fc1e95f17b987779767145c018369e",
+  "sha256": "8279e4b575edc4bf83b8a4461ba03f62c5d2aeaf280bc71256958cf31edaf862",
+  "signature": "5022315a3f226c62c9bf3911b5bb8c28f1779732fd81dc2e2c61b8fd6e5d15cadff0758088e9bfcc396e7f8af0c088f0e341fea92fa4a19a2ac9df801a24e4f0",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5201587,
-  "version": "2.2.32"
+  "sizeBytes": 5207326,
+  "version": "2.2.33"
 }
