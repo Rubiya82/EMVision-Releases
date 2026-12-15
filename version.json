@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.33-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.33/EMVision-update-2.2.33-win-x64.zip",
+  "assetName": "EMVision-update-2.2.34-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.34/EMVision-update-2.2.34-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "ee31ba84ba102d9f550b917c579633f848f8bd2ca45898e3a9b7572330f20c01",
-  "exeSizeBytes": 12455424,
+  "exeSha256": "a6dca7c81a7449440b1112c497b2527973ab7d3ee4282319aa9026a781e74f08",
+  "exeSizeBytes": 12463616,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-14T07:22:37+09:00",
+  "publishedAt": "2026-12-16T06:16:34+09:00",
   "releaseNotes": {
-    "en": "Updated Windows dashboard, web results, NG details and BUSY indicators.",
-    "ko": "Windows 메인 화면 배치와 웹 결과 표를 개선하고 NG 사유와 설정 중 BUSY 상태를 표시합니다."
+    "en": "Improved unit settings, test measurement and result display.",
+    "ko": "유닛 설정 창과 탭, 테스트 계측과 판정 표시를 개선했습니다."
   },
-  "releaseTag": "v2.2.33",
+  "releaseTag": "v2.2.34",
   "schemaVersion": 1,
-  "sha256": "8279e4b575edc4bf83b8a4461ba03f62c5d2aeaf280bc71256958cf31edaf862",
-  "signature": "5022315a3f226c62c9bf3911b5bb8c28f1779732fd81dc2e2c61b8fd6e5d15cadff0758088e9bfcc396e7f8af0c088f0e341fea92fa4a19a2ac9df801a24e4f0",
+  "sha256": "3bf21f5a826cf177e8d34b1dc74b86afb5cd0bbbb4b1cb6d4f4ed37e3a489f99",
+  "signature": "2390492c36bfeb8d0a62321848584ce8a95a4cc887235ce180597a0413ce5430c2d00c5bfe1bdc4a5776f698994d684b49706c1710dd9f0921fd3f70c2ea575a",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5207326,
-  "version": "2.2.33"
+  "sizeBytes": 5210283,
+  "version": "2.2.34"
 }
