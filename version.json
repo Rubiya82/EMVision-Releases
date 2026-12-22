@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.37-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.37/EMVision-update-2.2.37-win-x64.zip",
+  "assetName": "EMVision-update-2.2.38-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.38/EMVision-update-2.2.38-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "fac53bf38afe1343f5fba8df62f6ab8d68e8498fa447585c70f0986ff83a642a",
-  "exeSizeBytes": 13215744,
+  "exeSha256": "eb84c28f66530dce2c36f371e8b2d44a63db58e0246420211655b89ab19c355a",
+  "exeSizeBytes": 13600768,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-21T23:19:47+09:00",
+  "publishedAt": "2026-12-22T22:09:52+09:00",
   "releaseNotes": {
-    "en": "Auto Tune: with one good part in place, searches camera exposure (and gain) and one light channel for the best condition; a person applies a result from the table. External AI (MCP): drafts can target a new scene or another scene number, and the AI can read the output channels and external device settings to build communication output and robot calibration scenes.",
-    "ko": "Auto Tune: 양품 하나를 두고 카메라 노출(+게인)과 조명 밝기 1 채널을 바꿔 가며 가장 좋은 조건을 찾고, 결과표에서 사람이 골라 적용합니다. 외부 AI(MCP): 초안을 새 씬이나 다른 씬 번호에 만들 수 있고, 데이터 출력 통로와 외부 기기 설정을 읽어 통신 출력·로봇 캘리브레이션 씬을 구성합니다."
+    "en": "Scene guide: choose a goal (diameter, count, presence) and click the image to build an inspection scene. Limit proposal: suggests lower and upper limits from several good parts. Scene check: finds missing settings.",
+    "ko": "검사 만들기 (도우미): 목적(지름·개수·유무)을 고르고 화상을 누르면 검사 씬을 만들어 줍니다. 판정 기준 정하기: 양품 화상 여러 장으로 하한·상한을 제안합니다. 씬 점검: 빠뜨린 설정을 찾아 줍니다."
   },
-  "releaseTag": "v2.2.37",
+  "releaseTag": "v2.2.38",
   "schemaVersion": 1,
-  "sha256": "67511ba19fa7ead5e84134d839dcbf121b41331ea81b76e1c2453dbdac531c15",
-  "signature": "d545724676d07092ac7632e573a3297e582f5c274929e2d66d660b278a0f280a2756b93299faab50ff6c3884071700fe7be67774f540b414837a7d32a6fd9274",
+  "sha256": "dbbee7db44969f69aee278f1564133b5e48fe118562a10636f21def3ca4e6e8f",
+  "signature": "6f75ba8ba41eb23b0653d017d755b67e1d1c628cc3a0f64e2600252be46fbc940ed449f5efc70d61ea16eec699e4b4ba92f44708e7bcec9caa78cf47975c5d1f",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 5540437,
-  "version": "2.2.37"
+  "sizeBytes": 5745530,
+  "version": "2.2.38"
 }
