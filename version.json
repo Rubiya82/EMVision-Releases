@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.39-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.39/EMVision-update-2.2.39-win-x64.zip",
+  "assetName": "EMVision-update-2.2.40-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.40/EMVision-update-2.2.40-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "1b2fb8fe33ef4e02b5b27c222e24e5bfb1e013f4098b6a2ac8e6d38004169dbd",
-  "exeSizeBytes": 13960704,
+  "exeSha256": "2b8341919e186904352e7831ba75b4c7dffd4c7ad65cba075c3413203aee73a1",
+  "exeSizeBytes": 14367232,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-22T23:29:59+09:00",
+  "publishedAt": "2026-12-23T06:39:54+09:00",
   "releaseNotes": {
-    "en": "Scene guide: adds hole distance, width, pin pitch and position finding, follows parts that move, and previews the data sent to a PLC or robot. Fix: remote shutdown no longer hangs while the scene guide is open.",
-    "ko": "검사 만들기 (도우미): 두 구멍 간격·폭·핀 간격·위치 찾기를 더했고, 움직이는 자재를 따라가며, 결과를 PLC·로봇으로 보내는 형식을 미리 보고 정합니다. 수정: 검사를 만드는 중에 원격 종료하면 프로그램이 끝나지 않던 문제."
+    "en": "Adds practice images to the inspection wizard (no camera needed), a simple settings tab with the most used items, and descriptions for every setting. Fixes wizard candidates missing objects on top of a part and wrong width measurements near pins or holes.",
+    "ko": "검사 만들기 도우미에 카메라 없이 해 보는 연습 화상, 자주 쓰는 항목만 모은 간단 설정 탭과 모든 설정 항목의 설명을 넣었습니다. 도우미가 부품 위에 있는 물건을 후보로 찾지 못하던 문제와 폭을 잘못 재던 문제를 고쳤습니다."
   },
-  "releaseTag": "v2.2.39",
+  "releaseTag": "v2.2.40",
   "schemaVersion": 1,
-  "sha256": "b28cd921d3fb50feb7e5d65deb155995085d141ec966096be1647069ec0fc91e",
-  "signature": "4f72f14e1b8eda033caaf53b156feb23dfe700abe0cf7de34746c0b86788097f36cc5fd9d7f94b0ae6f3e9a7f23d149696f602c08f03770a3eb47bc761793cd6",
+  "sha256": "009f4366cc426cec9c7764567031918159854d5b924cbf1fc3e9410405035cbb",
+  "signature": "73c343ae605dc412e686ca11bfcc226dd214c20a7a079a3b717c3e530b2d94d251ce53cfc88ffbd6363412718e2b8c0f4c6c21bd407b8cfa72bed0a304dce5a4",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6077805,
-  "version": "2.2.39"
+  "sizeBytes": 6431808,
+  "version": "2.2.40"
 }
