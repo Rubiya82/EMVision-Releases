@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.40-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.40/EMVision-update-2.2.40-win-x64.zip",
+  "assetName": "EMVision-update-2.2.41-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.41/EMVision-update-2.2.41-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "2b8341919e186904352e7831ba75b4c7dffd4c7ad65cba075c3413203aee73a1",
-  "exeSizeBytes": 14367232,
+  "exeSha256": "1494eca49c1ec47804b25f87b40ae89df4bd0a7b98c06312ef6bf869330c4d18",
+  "exeSizeBytes": 14651904,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-23T06:39:54+09:00",
+  "publishedAt": "2026-12-23T15:56:09+09:00",
   "releaseNotes": {
-    "en": "Adds practice images to the inspection wizard (no camera needed), a simple settings tab with the most used items, and descriptions for every setting. Fixes wizard candidates missing objects on top of a part and wrong width measurements near pins or holes.",
-    "ko": "검사 만들기 도우미에 카메라 없이 해 보는 연습 화상, 자주 쓰는 항목만 모은 간단 설정 탭과 모든 설정 항목의 설명을 넣었습니다. 도우미가 부품 위에 있는 물건을 후보로 찾지 못하던 문제와 폭을 잘못 재던 문제를 고쳤습니다."
+    "en": "Scene guide: appearance inspection (scratches, stains, missing parts) learned from good images, warning when a bad part is mixed into the good samples, scratched and stained practice parts",
+    "ko": "검사 만들기 도우미에 흠집·얼룩·빠진 것을 찾는 외관 검사(양품 화상 학습), 양품에 섞인 불량품 알림, 연습 화상에 긁힘·얼룩 불량품 추가"
   },
-  "releaseTag": "v2.2.40",
+  "releaseTag": "v2.2.41",
   "schemaVersion": 1,
-  "sha256": "009f4366cc426cec9c7764567031918159854d5b924cbf1fc3e9410405035cbb",
-  "signature": "73c343ae605dc412e686ca11bfcc226dd214c20a7a079a3b717c3e530b2d94d251ce53cfc88ffbd6363412718e2b8c0f4c6c21bd407b8cfa72bed0a304dce5a4",
+  "sha256": "fca055ccb69723125f968905af9e2d78de4c5cd26edd9e978afdc550a9229076",
+  "signature": "394505b85168741b401e7333a5cc7b6786e061a2605df231bc442fffe90715a3dfdef14411c55722a790b483db8158f850bc6acd340d7a03bf74e0a0cd735a7f",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6431808,
-  "version": "2.2.40"
+  "sizeBytes": 6681706,
+  "version": "2.2.41"
 }
