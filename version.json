@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.41-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.41/EMVision-update-2.2.41-win-x64.zip",
+  "assetName": "EMVision-update-2.2.42-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.42/EMVision-update-2.2.42-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "1494eca49c1ec47804b25f87b40ae89df4bd0a7b98c06312ef6bf869330c4d18",
-  "exeSizeBytes": 14651904,
+  "exeSha256": "57ec34904b6b561cf110a5f0a9e941d194080685a526ccd79a013f7ecb535cb9",
+  "exeSizeBytes": 14654464,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-23T15:56:09+09:00",
+  "publishedAt": "2026-12-23T19:56:20+09:00",
   "releaseNotes": {
-    "en": "Scene guide: appearance inspection (scratches, stains, missing parts) learned from good images, warning when a bad part is mixed into the good samples, scratched and stained practice parts",
-    "ko": "검사 만들기 도우미에 흠집·얼룩·빠진 것을 찾는 외관 검사(양품 화상 학습), 양품에 섞인 불량품 알림, 연습 화상에 긁힘·얼룩 불량품 추가"
+    "en": "Fixed the display list on the main screen, which showed only 'flow link' and no units when opened.",
+    "ko": "메인 화면의 화면 표시 목록을 펼치면 '플로우 연동'만 보이고 유닛이 보이지 않던 문제를 고쳤습니다."
   },
-  "releaseTag": "v2.2.41",
+  "releaseTag": "v2.2.42",
   "schemaVersion": 1,
-  "sha256": "fca055ccb69723125f968905af9e2d78de4c5cd26edd9e978afdc550a9229076",
-  "signature": "394505b85168741b401e7333a5cc7b6786e061a2605df231bc442fffe90715a3dfdef14411c55722a790b483db8158f850bc6acd340d7a03bf74e0a0cd735a7f",
+  "sha256": "43a4aa4b9f7d1f7bca844831bd9d93217441135e343033af71a9b96a769bc426",
+  "signature": "a606a7ada3ee0831444534301bd650f75b45947b761bd5e4cc67667faaacc9b36df1d803e40e78432f545ad3bbd62b83f3a01e7598d872f4283670b76dcbb78e",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6681706,
-  "version": "2.2.41"
+  "sizeBytes": 6682637,
+  "version": "2.2.42"
 }
