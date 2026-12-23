@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.42-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.42/EMVision-update-2.2.42-win-x64.zip",
+  "assetName": "EMVision-update-2.2.43-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.43/EMVision-update-2.2.43-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "57ec34904b6b561cf110a5f0a9e941d194080685a526ccd79a013f7ecb535cb9",
-  "exeSizeBytes": 14654464,
+  "exeSha256": "47afdda5e45febd330bce22d168859750a3882d0b467706f93706aef14c69b24",
+  "exeSizeBytes": 14663168,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-23T19:56:20+09:00",
+  "publishedAt": "2026-12-23T20:43:23+09:00",
   "releaseNotes": {
-    "en": "Fixed the display list on the main screen, which showed only 'flow link' and no units when opened.",
-    "ko": "메인 화면의 화면 표시 목록을 펼치면 '플로우 연동'만 보이고 유닛이 보이지 않던 문제를 고쳤습니다."
+    "en": "Fixed hidden controls in unit settings (binary image view, webcam settings), the send packet box covered by the result list, and clipped button text after resetting the layout.",
+    "ko": "설정 화면의 '이진화 화상 보기'와 '웹캠 설정...' 버튼이 보이지 않던 문제, 송신 패킷 칸이 가려지던 문제, 레이아웃 초기화 뒤 글자가 잘리던 문제를 고쳤습니다."
   },
-  "releaseTag": "v2.2.42",
+  "releaseTag": "v2.2.43",
   "schemaVersion": 1,
-  "sha256": "43a4aa4b9f7d1f7bca844831bd9d93217441135e343033af71a9b96a769bc426",
-  "signature": "a606a7ada3ee0831444534301bd650f75b45947b761bd5e4cc67667faaacc9b36df1d803e40e78432f545ad3bbd62b83f3a01e7598d872f4283670b76dcbb78e",
+  "sha256": "0aa1714f613d16927064da9660b0c47942842b06c1ac956a2f215952df030ba7",
+  "signature": "cb9a85f83a75d0af5a78b29cc3420513c49123e17c593e64b312145ceafe8c2e7b140dfa52b5bf8974b056c6a36d086361d1c31783f2dafa351ee1a0ef44e454",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6682637,
-  "version": "2.2.42"
+  "sizeBytes": 6685589,
+  "version": "2.2.43"
 }
