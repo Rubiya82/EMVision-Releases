@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.44-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.44/EMVision-update-2.2.44-win-x64.zip",
+  "assetName": "EMVision-update-2.2.45-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.45/EMVision-update-2.2.45-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "25c0bd0fb485f7ec17d71660aeaaef649196bb2f9ad3539cda00b8cce756d3f6",
-  "exeSizeBytes": 14942208,
+  "exeSha256": "5ae081186bda64f91636d94ec8f83963179bf225801243e5ea95a0d1243c7178",
+  "exeSizeBytes": 14959104,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-24T06:17:04+09:00",
+  "publishedAt": "2026-12-24T21:00:26+09:00",
   "releaseNotes": {
-    "en": "Added AI chat (Web menu > AI chat). Ask in words and the AI drafts an inspection scene; a person reviews and applies it. Requires a cloud API key or an in-house AI server. The AI draft window now shows the image.",
-    "ko": "AI 대화가 들어갔습니다(웹 > AI 대화). 말로 부탁하면 AI 가 검사 씬 초안을 만들고, 사람이 확인해 적용합니다. 클라우드 API 키나 사내 AI 서버가 필요합니다. AI 초안 확인 창에 화상이 나옵니다."
+    "en": "Fixed check boxes and radio buttons in settings windows that looked like push buttons, and a cut-off button label in the software update window.",
+    "ko": "설정 창의 체크 상자와 라디오가 누름 단추처럼 보이던 문제와, 소프트웨어 업데이트 창의 버튼 글자가 잘리던 문제를 고쳤습니다."
   },
-  "releaseTag": "v2.2.44",
+  "releaseTag": "v2.2.45",
   "schemaVersion": 1,
-  "sha256": "c7b3d5971e8d6cdc92c9a6915cf684277ce87acb3ed484d27d064274a70d09a6",
-  "signature": "95e5eff8f815c7cc0855cc764abaca7da34c3f0877a464d8b0a49111180adb57e1eaefd5eb0c1c55f2376e98b7672dfa3878825df36852f6e0152eb1fe8f5d24",
+  "sha256": "0ec13b6ba200cbdaacdf79d63eb0d69388dff2840389b91ce836a485f288fdcd",
+  "signature": "0cf47679673ed795a2e0ea129744fb6e1dbef3d9d15f9f64f4f4f16bf4fa181a9f3791b145e4e7af28fc03cd97ae57768e3da5daef59cbdb883ce11716e44ce7",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6807711,
-  "version": "2.2.44"
+  "sizeBytes": 6819364,
+  "version": "2.2.45"
 }
