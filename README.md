@@ -1,5 +1,7 @@
 # EMVision 배포
 
+> **배포 저장소를 옮겼습니다.** v2.2.47부터는 [noeulsoft/EMVision-Release](https://github.com/noeulsoft/EMVision-Release/releases/latest)에만 올립니다. 이 저장소는 v2.2.45 이하를 쓰는 설비가 v2.2.46으로 업데이트할 수 있도록 남겨 둡니다.
+
 EMVision 판매용 실행 파일을 제공하는 배포 전용 저장소입니다.
 
 [최신 버전 다운로드](https://github.com/Rubiya82/EMVision-Releases/releases/latest)

@@ -1,22 +1,22 @@
 {
-  "assetName": "EMVision-update-2.2.45-win-x64.zip",
-  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.45/EMVision-update-2.2.45-win-x64.zip",
+  "assetName": "EMVision-update-2.2.46-win-x64.zip",
+  "downloadUrl": "https://github.com/Rubiya82/EMVision-Releases/releases/download/v2.2.46/EMVision-update-2.2.46-win-x64.zip",
   "exePath": "EMVision.exe",
-  "exeSha256": "5ae081186bda64f91636d94ec8f83963179bf225801243e5ea95a0d1243c7178",
-  "exeSizeBytes": 14959104,
+  "exeSha256": "c0fe3a6e46d41b9218e3bfdf421f4f5fad72cca430dfbfc00369e575c95342af",
+  "exeSizeBytes": 14960640,
   "keyId": "emvision-update-2026",
   "platform": "windows-x64",
   "published": true,
-  "publishedAt": "2026-12-24T21:00:26+09:00",
+  "publishedAt": "2026-12-24T23:29:38+09:00",
   "releaseNotes": {
-    "en": "Fixed check boxes and radio buttons in settings windows that looked like push buttons, and a cut-off button label in the software update window.",
-    "ko": "설정 창의 체크 상자와 라디오가 누름 단추처럼 보이던 문제와, 소프트웨어 업데이트 창의 버튼 글자가 잘리던 문제를 고쳤습니다."
+    "en": "Updates now come from the new release repository. This version is required to be notified of later versions. Inspection features are the same as v2.2.45.",
+    "ko": "새 버전을 확인하고 받는 곳을 새 배포 저장소로 바꿨습니다. 다음 버전부터 알림을 받으려면 이 버전이 필요합니다. 검사 기능은 v2.2.45 와 같습니다."
   },
-  "releaseTag": "v2.2.45",
+  "releaseTag": "v2.2.46",
   "schemaVersion": 1,
-  "sha256": "0ec13b6ba200cbdaacdf79d63eb0d69388dff2840389b91ce836a485f288fdcd",
-  "signature": "0cf47679673ed795a2e0ea129744fb6e1dbef3d9d15f9f64f4f4f16bf4fa181a9f3791b145e4e7af28fc03cd97ae57768e3da5daef59cbdb883ce11716e44ce7",
+  "sha256": "71369734d0ad5b0146bcd2e70432c0bff3256833367816c46795d63b0f9c0674",
+  "signature": "0b869804c6435141f7786f426fa070abcdb20e2f3b00a9616feb469ecd9c6dd04b0bfe7cf020bde1ae5ee2999cba2cb920806ebca94f7978b61c17477e3d7d2b",
   "signatureAlgorithm": "ecdsa-p256-sha256",
-  "sizeBytes": 6819364,
-  "version": "2.2.45"
+  "sizeBytes": 6820518,
+  "version": "2.2.46"
 }
